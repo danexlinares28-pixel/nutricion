@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Danex Nutrition \u0026 Supplement Tracker",
+  "description": "Customized clinical and sports nutrition guide, daily micro-supplement checklist, gym log, and server-side real-time Gemini health assistant tailored for Danex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
